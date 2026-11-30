@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad — Kiosync</title>
+<meta name="description" content="Política de privacidad de la app Kiosync (com.justme.kioscoApp).">
+<style>
+  :root { --bg: #ffffff; --fg: #1f2328; --muted: #59636e; --line: #d1d9e0; --head: #f6f8fa; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0d1117; --fg: #e6edf3; --muted: #9198a1; --line: #3d444d; --head: #151b23; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg);
+         font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 1.8rem; line-height: 1.25; margin: 0 0 4px; }
+  h2 { font-size: 1.25rem; margin: 2rem 0 .5rem; }
+  .fecha { color: var(--muted); margin: 0 0 1.5rem; }
+  code { font-size: .9em; }
+  .tabla { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+  th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: var(--head); }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+<h1>Política de privacidad — Kiosync</h1>
+<p class="fecha">Última actualización: 30 de noviembre de 2026</p>
+
+<h2>1. Quiénes somos y a qué aplica</h2>
+<p>Esta política explica qué datos recoge la app Kiosync (<code>com.justme.kioscoApp</code>), para qué los usa y con quién los comparte. El responsable es <strong>Socorro Romero Sánchez</strong>, con contacto en <strong><a href="mailto:icarrera@gruposrs.com">icarrera@gruposrs.com</a></strong>.</p>
+<p>Kiosync es una app de administración de dispositivos (MDM) y modo kiosco. Está pensada para <strong>teléfonos de empresa</strong>: la instala y configura la organización propietaria del equipo, no el usuario final. La organización decide qué reglas se aplican en el teléfono y recibe los reportes que se describen abajo.</p>
+
+<h2>2. Datos que recoge la app</h2>
+<p>Kiosync solo recoge los datos necesarios para administrar el teléfono de la empresa. No recoge contactos, mensajes, fotos, llamadas, historial de navegación ni contenido de otras apps.</p>
+<div class="tabla">
+<table>
+<thead><tr><th>Dato</th><th>Qué se recoge exactamente</th><th>¿Se envía al servidor?</th></tr></thead>
+<tbody>
+<tr><td>Datos del trabajador asignado</td><td>Número de trabajador, área y nombre del equipo que captura la empresa al registrarlo; nombre del trabajador que devuelve el sistema de RH de la empresa</td><td>Sí</td></tr>
+<tr><td>Identificadores del equipo</td><td>IMEI y número de serie, para ligar el teléfono al inventario de la empresa</td><td>Sí</td></tr>
+<tr><td>Ubicación</td><td>Ubicación precisa (latitud, longitud, precisión y hora), incluso con la app cerrada (en segundo plano). En teléfonos que la empresa marca como «de tráfico» se guarda un historial cada cierto intervalo, aun sin internet</td><td>Sí</td></tr>
+<tr><td>Estado del equipo</td><td>Marca, modelo, versión de Android, versión de la app, nivel de batería y si está cargando, almacenamiento libre, tipo de conexión y tiempo encendido</td><td>Sí</td></tr>
+<tr><td>Apps del equipo</td><td>Lista de apps instaladas, para que la empresa elija cuáles bloquear o instalar; se envían solo las apps bloqueadas y el resultado de las apps que instala la empresa</td><td>Parcial</td></tr>
+<tr><td>Claves de acceso</td><td>Clave de empresa y clave de encargado. La clave de empresa se guarda en el teléfono solo como hash cifrado</td><td>Solo para validarlas</td></tr>
+<tr><td>Contenido de pantalla (servicio de accesibilidad)</td><td>Textos de la app Ajustes, leídos en el momento para cerrar las pantallas que permitirían desinstalar la app</td><td>No, se procesa solo en el teléfono</td></tr>
+<tr><td>Tráfico de red (VPN local)</td><td>Se usa para cortar el internet de las apps que indique la empresa. No se lee, guarda ni envía el contenido del tráfico</td><td>No</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>3. Para qué se usan los datos</h2>
+<p>Los datos se usan solo para que la empresa administre sus teléfonos. No se usan para publicidad, no se venden y no se usan para crear perfiles fuera de la relación laboral.</p>
+<ul>
+<li><strong>Registrar el teléfono</strong> y asignarlo al trabajador correcto, y registrar los cambios de trabajador que hace un encargado.</li>
+<li><strong>Llevar el inventario</strong> de equipos de la empresa (IMEI y número de serie).</li>
+<li><strong>Aplicar las reglas de la empresa:</strong> bloquear apps, instalar o actualizar las apps de trabajo y cortar el internet o el Bluetooth cuando la empresa lo indica.</li>
+<li><strong>Mostrar a la empresa dónde está el equipo</strong> y su estado (batería, conexión, almacenamiento), para soporte, seguridad y recuperación en caso de pérdida o robo.</li>
+<li><strong>Impedir que se quite la app</strong> del teléfono sin autorización, mediante el servicio de accesibilidad o los permisos de administrador del dispositivo.</li>
+</ul>
+<p>La app envía un reporte de estado aproximadamente cada 15 minutos mientras está registrada.</p>
+
+<h2>4. Con quién se comparten y cómo se protegen</h2>
+<p>Los datos se envían solo al servidor de administración (MDM) que opera <strong>Constanza</strong> por cuenta de la empresa dueña del teléfono. Solo la empresa y su personal autorizado pueden ver los datos de sus equipos.</p>
+<ul>
+<li>No compartimos los datos con terceros para publicidad ni los vendemos.</li>
+<li>Para validar al trabajador, el servidor consulta el sistema de recursos humanos (RH) de la propia empresa.</li>
+<li>Podemos revelar datos si una autoridad competente lo exige conforme a la ley.</li>
+<li>Toda la comunicación entre la app y el servidor va cifrada con HTTPS.</li>
+<li>Cada teléfono usa su propio token de acceso, y la clave de empresa se guarda en el teléfono solo como hash.</li>
+</ul>
+
+<h2>5. Cuánto tiempo se guardan y cómo se borran</h2>
+<p>Los reportes de estado y ubicación se guardan durante <strong>12 meses</strong> y después se eliminan. Los datos del registro del equipo se guardan mientras el teléfono esté dado de alta en la empresa.</p>
+<ul>
+<li>Cuando la empresa da de baja el teléfono, la app deja de enviar datos y borra su sesión.</li>
+<li>Al desinstalar la app o restablecer el teléfono de fábrica se borran todos los datos guardados en el equipo.</li>
+<li>Para pedir que se borren los datos del servidor, escribe a <strong><a href="mailto:icarrera@gruposrs.com">icarrera@gruposrs.com</a></strong> o a tu empresa.</li>
+</ul>
+
+<h2>6. Tus derechos, menores, cambios y contacto</h2>
+<p>Puedes pedir acceso, rectificación, cancelación u oposición al uso de tus datos (derechos ARCO), conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares. Escribe a <strong><a href="mailto:icarrera@gruposrs.com">icarrera@gruposrs.com</a></strong> y te responderemos en un máximo de 20 días hábiles.</p>
+<ul>
+<li><strong>Menores de edad:</strong> la app es para teléfonos de trabajo y no está dirigida a menores de 18 años.</li>
+<li><strong>Cambios:</strong> si cambiamos esta política, publicaremos la nueva versión en esta misma página con su fecha de actualización.</li>
+<li><strong>Contacto:</strong> <a href="mailto:icarrera@gruposrs.com">icarrera@gruposrs.com</a>.</li>
+</ul>
+</main>
+</body>
+</html>
